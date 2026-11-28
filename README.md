@@ -345,6 +345,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3876-construct-uniform-parity-array-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -658,6 +659,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -924,6 +926,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3731-find-missing-elements](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 | [3748-sort-matrix-by-diagonals](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3748-sort-matrix-by-diagonals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -960,6 +963,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 | [3678-design-task-manager](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3678-design-task-manager) |
 | [3863-power-grid-maintenance](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3863-power-grid-maintenance) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
 | ------- |
