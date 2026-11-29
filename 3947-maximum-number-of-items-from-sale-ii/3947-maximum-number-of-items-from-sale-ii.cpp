@@ -1,37 +1,47 @@
 class Solution {
 public:
     int maximumSaleItems(vector<vector<int>>& items, int budget) {
-        sort(items.begin(), items.end(),
-             [](const auto& a, const auto& b) { return a[1] < b[1]; });
-        int mx = 0;
-        for (const auto& item : items) {
-            mx = max(mx, item[0]);
+        int res = 0;
+        int maxDiv = 0;
+        unordered_map<int, int> divisors;
+        unordered_map<int, int> freqs;
+        for (int i = 0; i < items.size(); i++) {
+            freqs[items[i][0]]++;
+            maxDiv = max(maxDiv, items[i][0]);
         }
-        vector<int> freq(mx + 1, 0);
-        for (const auto& item : items) {
-            freq[item[0]]++;
-        }
-        for (int i = 1; i <= mx; i++) {
-            if (freq[i] > 0) {
-                for (int j = i * 2; j <= mx; j += i) {
-                    freq[i] += freq[j];
-                }
+        for (auto it : freqs) {
+            int start = it.first;
+            divisors[start] = it.second;
+            for (int i = start + start; i <= maxDiv; i += start) {
+                divisors[start] += freqs[i];
             }
+            divisors[start] = max(divisors[start] - 1, 0);
         }
-
-        int mn = items[0][1];
-        int ans = 0;
-        for (const auto& item : items) {
-            int factor = item[0], price = item[1];
-            if (price - mn > mn) {
+        cout << divisors[2];
+        sort(items.begin(), items.end(), [](vector<int>& a, vector<int>&b){
+            return a[1] < b[1];
+        });
+        for(int i = 0; i < items.size(); i++)
+        {
+            int numDiv = divisors[items[i][0]];
+            int price = items[i][1];
+            if(price > items[0][1] * 2)
+            {
                 break;
             }
-            int cnt = freq[factor] - 1;
-            int take = min(cnt, budget / price);
-            ans += take * 2;
-            budget -= take * price;
+            if(numDiv == 0)
+            {
+                continue;
+            }
+            int copies = min(budget / price, numDiv);
+            res += copies * 2;
+            budget -= copies * price;
+            if(budget < price)
+            {
+                break;
+            }
         }
-        ans += budget / mn;
-        return ans;
+        res += (budget / items[0][1]);
+        return res;
     }
 };
