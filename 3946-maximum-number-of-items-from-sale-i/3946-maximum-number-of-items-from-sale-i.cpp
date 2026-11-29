@@ -1,42 +1,42 @@
 class Solution {
 public:
     int maximumSaleItems(vector<vector<int>>& items, int budget) {
-        vector<vector<int>> dp(budget + 1, vector<int>(items.size(), -1));
-        int minItem = 1500;
+        vector<vector<int>> dp(items.size(), vector<int>(budget + 1, -1));
+        int mn = INT_MAX;
         unordered_map<int, int> divisors;
-        unordered_map<int, int> freqs;
-        for (int i = 0; i < items.size(); i++) {
-            minItem = min(minItem, items[i][1]);
-            freqs[items[i][0]]++;
-        }
-        for (auto& it1 : freqs) {
-            divisors[it1.first] = 0;
-            for (auto& it2 : freqs) {
-                if(it2.first % it1.first == 0)
+        for(int i = 0; i < items.size(); i++)
+        {
+            for(int j = 0; j < items.size(); j++)
+            {
+                if(i != j && items[j][0] % items[i][0] == 0)
                 {
-                    divisors[it1.first] += it2.second;
+                    divisors[i]++;
                 }
             }
-            divisors[it1.first] = max(divisors[it1.first] - 1, 0);
+            mn = min(mn, items[i][1]);
         }
-        return solve(items, dp, divisors, 0, 0, budget, minItem);
+        return solve(items, dp, divisors, 0, budget, mn);
     }
 private:
-    int solve(vector<vector<int>>& items, vector<vector<int>>& dp, unordered_map<int, int>& divisors, int i, int curPrice, int budget, int minItem)
+    int solve(vector<vector<int>>& items, vector<vector<int>>& dp, unordered_map<int, int>& divisors, int i, int budget, int& mn)
     {
         if(i == items.size())
         {
-            return (budget - curPrice) / minItem;
+            return budget / mn;
         }
-        if(dp[curPrice][i] == -1)
+        if(dp[i][budget] == -1)
         {
-            dp[curPrice][i] = 0;
-            if(curPrice + items[i][1] <= budget)
+            dp[i][budget] = 0;
+            int cur = 0;
+            if(budget - items[i][1] >= 0)
             {
-                dp[curPrice][i] = max(dp[curPrice][i], solve(items, dp, divisors, i + 1, curPrice + items[i][1], budget, minItem) + 1 + divisors[items[i][0]]);
+                cur = divisors[i] + 1;
+                cur += solve(items, dp, divisors, i + 1, budget - items[i][1], mn);
+                dp[i][budget] = max(dp[i][budget], cur);
             }
-            dp[curPrice][i] = max(dp[curPrice][i], solve(items, dp, divisors, i + 1, curPrice, budget, minItem));
+            cur = solve(items, dp, divisors, i + 1, budget, mn);
+            dp[i][budget] = max(dp[i][budget], cur);
         }
-        return dp[curPrice][i];
+        return dp[i][budget];
     }
 };
