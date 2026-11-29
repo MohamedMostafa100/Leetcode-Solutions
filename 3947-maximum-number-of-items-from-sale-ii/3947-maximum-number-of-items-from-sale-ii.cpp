@@ -17,7 +17,6 @@ public:
             }
             divisors[start] = max(divisors[start] - 1, 0);
         }
-        cout << divisors[2];
         sort(items.begin(), items.end(), [](vector<int>& a, vector<int>&b){
             return a[1] < b[1];
         });
