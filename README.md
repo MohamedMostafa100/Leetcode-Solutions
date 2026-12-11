@@ -513,6 +513,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3797-design-spreadsheet](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3797-design-spreadsheet) |
 | [3838-weighted-word-mapping](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3983-subsequence-after-one-replacement](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -996,6 +997,7 @@ A collection of LeetCode questions! - Created using [LeetHub v2](https://github.
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/MohamedMostafa100/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
